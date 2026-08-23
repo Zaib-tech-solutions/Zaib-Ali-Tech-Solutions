@@ -1,1 +1,33 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="PF5IBKl2kcxYGaIJ9cVLRij8-YO7ilk7Ph7G4_WdbnM">
+<title>Zaib Ali Tech Solutions | Coming Soon</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;color:#eef2ff;background:#09090b;overflow:hidden}body:before,body:after{content:"";position:fixed;border-radius:50%;filter:blur(120px);opacity:.4}body:before{width:600px;height:600px;background:#4f46e5;top:-250px;right:-180px}body:after{width:500px;height:500px;background:#06b6d4;bottom:-230px;left:-170px}.card{position:relative;z-index:2;width:min(92%,850px);padding:55px;border:1px solid #ffffff18;border-radius:30px;background:#ffffff0d;backdrop-filter:blur(18px);box-shadow:0 30px 80px #0008;text-align:center}.icon{width:92px;height:92px;margin:auto;border-radius:26px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#818cf8,#22d3ee);color:#08111f;font-size:28px;font-weight:900}.badge{display:inline-block;margin-top:26px;padding:8px 16px;border:1px solid #818cf855;border-radius:999px;color:#a5b4fc;font-size:12px;letter-spacing:2px;text-transform:uppercase}h1{font-size:44px;line-height:1.15;margin:20px 0 12px}p{color:#cbd5e1;font-size:17px;line-height:1.8}.timer{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:36px 0}.unit{min-width:95px;padding:18px;border-radius:17px;background:#ffffff0b;border:1px solid #ffffff12}.num{font-size:33px;font-weight:800}.label{margin-top:6px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#94a3b8}.btn{display:inline-block;padding:15px 30px;border-radius:999px;background:linear-gradient(90deg,#818cf8,#22d3ee);color:#08111f;text-decoration:none;font-weight:800}footer{margin-top:28px;color:#64748b;font-size:12px}@media(max-width:600px){.card{padding:40px 20px}h1{font-size:31px}.unit{min-width:76px}.num{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="icon">&lt;/&gt;</div>
+<div class="badge">Something New Is Coming</div>
+<h1>Zaib Ali Tech Solutions</h1>
+<p>We're building a fresh digital experience.<br>Our official website will be available soon.</p>
+<div class="timer">
+<div class="unit"><div class="num" id="days">00</div><div class="label">Days</div></div>
+<div class="unit"><div class="num" id="hours">00</div><div class="label">Hours</div></div>
+<div class="unit"><div class="num" id="minutes">00</div><div class="label">Minutes</div></div>
+<div class="unit"><div class="num" id="seconds">00</div><div class="label">Seconds</div></div>
+</div>
+<a class="btn" href="https://zaib-tech-solutions.github.io/Zaib-Ali-Tech-Solutions/" target="_blank">Visit Website</a>
+<footer>© 2026 Zaib Ali Tech Solutions. All Rights Reserved.</footer>
+</div>
+<script>
+const launch=new Date();launch.setDate(launch.getDate()+95);
+function update(){let r=Math.max(0,launch-new Date());let d=Math.floor(r/86400000);r%=86400000;let h=Math.floor(r/3600000);r%=3600000;let m=Math.floor(r/60000);r%=60000;let s=Math.floor(r/1000);days.textContent=d;hours.textContent=String(h).padStart(2,"0");minutes.textContent=String(m).padStart(2,"0");seconds.textContent=String(s).padStart(2,"0")}
+update();setInterval(update,1000);
+</script>
+</body>
+</html>
